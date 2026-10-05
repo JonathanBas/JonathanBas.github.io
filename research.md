@@ -4,7 +4,7 @@ title: Research topics
 ---
 
 <details markdown="1">
-<summary><strong>1. Spatial and temporal modelling of zoonotic mosquito-borne diseases using serological and case data</strong></summary>
+<summary><strong>1. Spatial and temporal modelling of zoonotic mosquito-borne diseases</strong></summary>
 
 I combine serological data and case reporting data with models accounting for the spatial and temporal heterogeneity of mosquito-borne diseases. I have worked on West Nile virus and Rift Valley Fever virus, at multiple scales, in European and island settings.
 
